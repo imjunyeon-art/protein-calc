@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://imjunyeon-art.github.io/protein-calc/sitemap.xml
